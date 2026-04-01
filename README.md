@@ -1,20 +1,130 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🌦️ Weather App (React + TypeScript)
 
-# Run and deploy your AI Studio app
+## 📌 Overview
 
-This contains everything you need to run your app locally.
+This is a modern and responsive weather application built using **React** and **TypeScript**.
 
-View your app in AI Studio: https://ai.studio/apps/38a2bae9-2c18-403e-af37-14dc3e0175b3
+The app provides real-time as well as historical weather data using the **Open-Meteo API**, with a clean and user-friendly interface styled using **Tailwind CSS**.
 
-## Run Locally
+It also includes interactive charts powered by **Recharts** and automatic location detection using the browser's Geolocation API.
 
-**Prerequisites:**  Node.js
+---
 
+## 🚀 Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+* 🌍 Search weather by city
+* 📍 Auto-detect user location (Geolocation API)
+* 🌡️ Real-time weather data (temperature, wind, humidity)
+* 📊 Interactive charts for weather trends (Recharts)
+* 📅 **Historical Weather Data Page**
+
+  * Select a specific date
+  * View past weather data
+  * Analyze trends visually
+* ⚡ Optimized API calls for better performance
+* 📱 Fully responsive UI
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React + TypeScript
+* **Styling:** Tailwind CSS
+* **Charts:** Recharts
+* **API:** Open-Meteo Weather API
+* **Geolocation:** Browser Geolocation API
+
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+ ├── services/
+ ├── App.tsx
+ └── main.tsx
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/vanshsharma0058/Weather_Dashboard.git
+```
+
+2. Navigate to project folder:
+
+```bash
+cd Weather_Dashboard
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Run the app:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌐 API Used
+
+* Open-Meteo Weather API
+* Free and no API key required
+
+---
+
+## 📊 Charts & Visualization
+
+Weather data is visualized using **Recharts**, including:
+
+* Temperature trends
+* Hourly & daily comparisons
+* Historical vs current data insights
+
+---
+
+## 📍 Geolocation Feature
+
+* Detects user's current location automatically
+* Fetches weather using latitude & longitude
+* Improves user experience by reducing manual input
+
+---
+
+## 📅 Historical Data Feature
+
+* Users can select a specific date
+* Fetches past weather data from API
+* Displays results using charts for better analysis
+* Helps in understanding weather patterns over time
+
+---
+
+## 🎯 Future Improvements
+
+* 🌙 Dark mode
+* 📅 Extended forecast (7–14 days)
+* 🔔 Weather alerts & notifications
+* 📊 Advanced analytics dashboard
+* 🌐 Multi-language support
+
+---
+
+## 👨‍💻 Author
+
+**Vansh Sharma**
+
+---
+
+## ⭐ Show Your Support
+
+If you like this project, give it a ⭐ on GitHub!
