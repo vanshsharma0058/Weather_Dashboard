@@ -1,0 +1,5 @@
+{
+  "name": "Weather Dashboard",
+  "description": "A high-performance weather dashboard with real-time and historical insights using Open-Meteo API.",
+  "requestFramePermissions": ["geolocation"]
+}
